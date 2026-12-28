@@ -1,0 +1,35 @@
+name: Publish signed APK
+on:
+  push:
+    branches: [local-ai-update-info]
+    paths:
+      - 'version.json'
+      - 'apk-v*/**'
+      - '.github/workflows/assemble-apk.yml'
+permissions:
+  contents: write
+concurrency:
+  group: local-ai-publish
+  cancel-in-progress: true
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and assemble signed APK
+        run: |
+          python3 - <<'PY'
+          import json, hashlib
+          from pathlib import Path
+          v = json.loads(Path("version.json").read_text())
+          data = b"".join(Path(p).read_bytes() for p in v["parts"])
+          assert len(data) == v["bytes"]
+          assert hashlib.sha256(data).hexdigest() == v["sha256"]
+          Path("Local-AI-Update.apk").write_bytes(data)
+          PY
+      - name: Publish verified APK
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Local-AI-Update.apk
+          git diff --cached --quiet || (git commit -m "Publish verified signed APK" && git push origin HEAD:local-ai-update-info)
