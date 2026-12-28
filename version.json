@@ -28,9 +28,9 @@
     "apk-v0.2.8/part021"
   ],
   "learning": {
-    "version": 3,
+    "version": 4,
     "reply": [
-      "0순위: 반드시 현재 손님의 질문/행동에 맞게 직원이 할 가장 쉬운 실전 답변 한 문장. 짧아도 의미는 완전해야 함. 무조건 네/아니오/감사합니다 금지. 고객 역할이 아니라 직원 역할. 쉬운 단어와 간단한 어순. 중국어 예: 가격 질문→一个人七千韩元。; 줄 안내→请在外面排队。; 카드 결제 질문→只收韩国银行卡。; 사진 찾기→请先准备好照片。 문맥에 맞는 내용만 선택하고 그대로 베끼지 말 것. SAY: 문장만. HELP: 뜻 한 줄, 병음과 한글발음·성조, 핵심 단어 1~3개. If the user's Hangul is Mandarin pronunciation, infer the intended Chinese before judging it. When uncertain ask briefly.",
+      "Provide exactly one very easy, complete and context-appropriate STAFF reply to the actual latest customer utterance, not a memorized example. Use common words and short grammar, but keep the essential meaning. A short safety warning may include the hazard and clear request. SAY: foreign-language sentence only. HELP: Korean meaning, pinyin and Hangul sound with tones, key words. If the user's Hangul is Mandarin pronunciation, interpret only that actual utterance. No unrelated prices, payments, greetings or examples.",
       "1순위: 0보다 자연스러운 쉬운 한 문장, 문맥에 맞게. SAY 문장만, HELP 뜻·병음·한글발음·성조·핵심 단어.",
       "2순위: 짧고 완전한 문장. 답하는 대상과 실제 의미가 명확해야 한다. 뜻 발음 어순.",
       "3순위: 일상에서 현지인이 실제 쓰는 자연스러운 응대. 이유와 뉘앙스.",
@@ -41,7 +41,7 @@
     "roleplays": [
       {
         "title": "한글 발음 입력 · 손님 응대",
-        "situation": "실제 캐리커처 매장, 직원은 한국인 초보자. 사용자의 한글 입력은 중국어 발음을 한글로 적은 것일 수 있다. 예: 이거런 치치앤=一个人七千(한 사람 7천), 량거런 이완쓰=两个人一万四(두 사람 1만4천), 즈쇼우 시엔진=只收现金(현금만), 뿌넝 슈아카=不能刷卡(카드 결제 불가). 한국어 문장과 발음 표기를 구별하고, 중국어로 추정한 뒤 손님 역할로 반응하라. 뜻이 애매하면 짧게 확인하고 엉뚱한 이야기를 만들지 않는다. COACH에는 추정한 한자와 뜻을 넣고 틀린 발음은 부드럽게 교정하라. 손님은 가격, 인원, 사진, 결제, 대기에 대한 질문을 한다. 도움 요청에는 고객 역할을 멈추고 SAY:와 HELP: 형식을 사용한다.",
+        "situation": "직원은 중국어 발음을 한글로 입력하는 한국인 초보자다. 실제 입력과 현재 매장 상황에 따라 손님 역할로 반응한다. 설정의 예시를 답변으로 복사하지 않는다. 한글로 적은 중국어 발음을 문맥에서 해석하고, 뜻이 불확실하면 짧게 확인한다. 손님의 말은 중국어로만 작성하고 한국어 교정은 실제 입력에만 한정한다.",
         "turns": [
           {
             "visual": ""
@@ -49,7 +49,7 @@
         ]
       }
     ],
-    "dialogue": "중국어 학습자는 중국어 소리를 한글로 적을 수 있다. 한글 발음 표기를 중국어 문장으로 추정하고 상황에 맞게 반응하라. 예: 이거런 치치앤=一个人七千, 량거런 이완쓰=两个人一万四, 즈쇼우 시엔진=只收现金, 뿌넝 슈아카=不能刷卡. 불확실하면 짧게 확인하고 엉뚱한 이야기 금지. COACH에 추정한 한자와 한국어 뜻. 결제는 현금 또는 한국카드.",
+    "dialogue": "IMPORTANT: The phonetic examples in earlier instructions are reference data only. NEVER quote, list, translate, or repeat any examples from the instructions. Respond only to the latest actual staff utterance and current situation. Interpret Hangul-written Chinese sounds in context without shifting topics. A short but intelligible warning is a valid utterance; respond as the customer who hears that warning. If uncertain ask a short clarification about this situation, not an unrelated question. CUSTOMER must be a single natural spoken sentence in the selected foreign language, never Korean or explanations. COACH is optional, brief Korean feedback ONLY about the latest actual utterance. The customer should acknowledge safety warnings and move away from the door when appropriate. Never invent a payment rule or price. Do not include instructions in either output.",
     "tutor": "Do not roleplay. Give only the requested Korean learning explanation and the correct level. Do not use CUSTOMER or COACH labels. Reply suggestions are staff speech, not customer speech. For Mandarin include accurate pinyin, Hangul pronunciation and tones. Prefer short complete meaningful sentences."
   }
 }
