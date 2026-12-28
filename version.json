@@ -1,1 +1,33 @@
-{"versionCode":8,"versionName":"0.2.6","bytes":16066822,"sha256":"b43ba9f11c5543adf8d0289a99691d78998a2266ee5ee9d7421abb876fcbe2f0","parts":["apk-v0.2.6/part000","apk-v0.2.6/part001","apk-v0.2.6/part002","apk-v0.2.6/part003","apk-v0.2.6/part004","apk-v0.2.6/part005","apk-v0.2.6/part006","apk-v0.2.6/part007","apk-v0.2.6/part008","apk-v0.2.6/part009","apk-v0.2.6/part010","apk-v0.2.6/part011","apk-v0.2.6/part012","apk-v0.2.6/part013","apk-v0.2.6/part014","apk-v0.2.6/part015","apk-v0.2.6/part016","apk-v0.2.6/part017","apk-v0.2.6/part018","apk-v0.2.6/part019","apk-v0.2.6/part020","apk-v0.2.6/part021"]}
+{
+  "versionCode": 9,
+  "versionName": "0.2.7",
+  "bytes": 16083206,
+  "sha256": "649bd93e2919f1cd4f06f482d35928a663accb3c2c0cd92bde3485a0f9221239",
+  "parts": [
+    "apk-v0.2.7/part000",
+    "apk-v0.2.7/part001",
+    "apk-v0.2.7/part002",
+    "apk-v0.2.7/part003",
+    "apk-v0.2.7/part004",
+    "apk-v0.2.7/part005",
+    "apk-v0.2.7/part006",
+    "apk-v0.2.7/part007",
+    "apk-v0.2.7/part008",
+    "apk-v0.2.7/part009",
+    "apk-v0.2.7/part010",
+    "apk-v0.2.7/part011",
+    "apk-v0.2.7/part012",
+    "apk-v0.2.7/part013",
+    "apk-v0.2.7/part014",
+    "apk-v0.2.7/part015",
+    "apk-v0.2.7/part016",
+    "apk-v0.2.7/part017",
+    "apk-v0.2.7/part018",
+    "apk-v0.2.7/part019",
+    "apk-v0.2.7/part020",
+    "apk-v0.2.7/part021"
+  ],
+  "learning": {
+    "version": 1
+  }
+}
