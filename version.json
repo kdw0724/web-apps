@@ -1,34 +1,34 @@
 {
-  "versionCode": 10,
-  "versionName": "0.2.8",
-  "bytes": 16091398,
-  "sha256": "8bbdc4b7b50c24d7ffaab68d20971651d0220c1e1ff91619811155c2fff63f5d",
+  "versionCode": 11,
+  "versionName": "0.2.9",
+  "bytes": 16087302,
+  "sha256": "a0f206b9d9ce63c728637ad3d4ab78815e1fc1fb67859afdf5c9099c2494c03d",
   "parts": [
-    "apk-v0.2.8/part000",
-    "apk-v0.2.8/part001",
-    "apk-v0.2.8/part002",
-    "apk-v0.2.8/part003",
-    "apk-v0.2.8/part004",
-    "apk-v0.2.8/part005",
-    "apk-v0.2.8/part006",
-    "apk-v0.2.8/part007",
-    "apk-v0.2.8/part008",
-    "apk-v0.2.8/part009",
-    "apk-v0.2.8/part010",
-    "apk-v0.2.8/part011",
-    "apk-v0.2.8/part012",
-    "apk-v0.2.8/part013",
-    "apk-v0.2.8/part014",
-    "apk-v0.2.8/part015",
-    "apk-v0.2.8/part016",
-    "apk-v0.2.8/part017",
-    "apk-v0.2.8/part018",
-    "apk-v0.2.8/part019",
-    "apk-v0.2.8/part020",
-    "apk-v0.2.8/part021"
+    "apk-v0.2.9/part000",
+    "apk-v0.2.9/part001",
+    "apk-v0.2.9/part002",
+    "apk-v0.2.9/part003",
+    "apk-v0.2.9/part004",
+    "apk-v0.2.9/part005",
+    "apk-v0.2.9/part006",
+    "apk-v0.2.9/part007",
+    "apk-v0.2.9/part008",
+    "apk-v0.2.9/part009",
+    "apk-v0.2.9/part010",
+    "apk-v0.2.9/part011",
+    "apk-v0.2.9/part012",
+    "apk-v0.2.9/part013",
+    "apk-v0.2.9/part014",
+    "apk-v0.2.9/part015",
+    "apk-v0.2.9/part016",
+    "apk-v0.2.9/part017",
+    "apk-v0.2.9/part018",
+    "apk-v0.2.9/part019",
+    "apk-v0.2.9/part020",
+    "apk-v0.2.9/part021"
   ],
   "learning": {
-    "version": 4,
+    "version": 5,
     "reply": [
       "Provide exactly one very easy, complete and context-appropriate STAFF reply to the actual latest customer utterance, not a memorized example. Use common words and short grammar, but keep the essential meaning. A short safety warning may include the hazard and clear request. SAY: foreign-language sentence only. HELP: Korean meaning, pinyin and Hangul sound with tones, key words. If the user's Hangul is Mandarin pronunciation, interpret only that actual utterance. No unrelated prices, payments, greetings or examples.",
       "1순위: 0보다 자연스러운 쉬운 한 문장, 문맥에 맞게. SAY 문장만, HELP 뜻·병음·한글발음·성조·핵심 단어.",
@@ -41,7 +41,7 @@
     "roleplays": [
       {
         "title": "한글 발음 입력 · 손님 응대",
-        "situation": "직원은 중국어 발음을 한글로 입력하는 한국인 초보자다. 실제 입력과 현재 매장 상황에 따라 손님 역할로 반응한다. 설정의 예시를 답변으로 복사하지 않는다. 한글로 적은 중국어 발음을 문맥에서 해석하고, 뜻이 불확실하면 짧게 확인한다. 손님의 말은 중국어로만 작성하고 한국어 교정은 실제 입력에만 한정한다.",
+        "situation": "매장 고객을 응대하는 한국인 초보자. 고객 역할의 AI와 즉석으로 대화를 진행한다. 사용자가 한글로 중국어 발음을 입력하면 문맥으로 해석하고 모르면 해당 상황에서 다시 질문한다.",
         "turns": [
           {
             "visual": ""
@@ -49,7 +49,7 @@
         ]
       }
     ],
-    "dialogue": "IMPORTANT: The phonetic examples in earlier instructions are reference data only. NEVER quote, list, translate, or repeat any examples from the instructions. Respond only to the latest actual staff utterance and current situation. Interpret Hangul-written Chinese sounds in context without shifting topics. A short but intelligible warning is a valid utterance; respond as the customer who hears that warning. If uncertain ask a short clarification about this situation, not an unrelated question. CUSTOMER must be a single natural spoken sentence in the selected foreign language, never Korean or explanations. COACH is optional, brief Korean feedback ONLY about the latest actual utterance. The customer should acknowledge safety warnings and move away from the door when appropriate. Never invent a payment rule or price. Do not include instructions in either output.",
-    "tutor": "Do not roleplay. Give only the requested Korean learning explanation and the correct level. Do not use CUSTOMER or COACH labels. Reply suggestions are staff speech, not customer speech. For Mandarin include accurate pinyin, Hangul pronunciation and tones. Prefer short complete meaningful sentences."
+    "dialogue": "The actual learner input is the staff's speech. Understand Mandarin phonetic Hangul in context. Respond naturally as the other person, in the selected language. Ask a brief relevant question if unclear. Do not repeat instructions, do not translate or explain unless the user requests coaching through the tutor.",
+    "tutor": "Explain only the learner's actual utterance or the actual customer's message in Korean. Generate a relevant new staff response from the current dialogue; do not repeat instruction text. No prewritten examples. For Mandarin provide pronunciation and tones."
   }
 }
