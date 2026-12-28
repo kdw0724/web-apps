@@ -1,35 +1,61 @@
-name: Publish signed APK
+name: Assemble signed APK
 on:
   push:
     branches: [local-ai-update-info]
     paths:
-      - 'version.json'
+      - version.json
+      - pending-release.json
       - 'apk-v*/**'
       - '.github/workflows/assemble-apk.yml'
+  workflow_dispatch:
 permissions:
   contents: write
 concurrency:
-  group: local-ai-publish
-  cancel-in-progress: true
+  group: local-ai-release
+  cancel-in-progress: false
 jobs:
-  publish:
+  assemble:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Verify and assemble signed APK
+      - name: Verify and publish
         run: |
           python3 - <<'PY'
-          import json, hashlib
           from pathlib import Path
-          v = json.loads(Path("version.json").read_text())
-          data = b"".join(Path(p).read_bytes() for p in v["parts"])
-          assert len(data) == v["bytes"]
-          assert hashlib.sha256(data).hexdigest() == v["sha256"]
-          Path("Local-AI-Update.apk").write_bytes(data)
+          import base64, gzip, hashlib, json
+          def sha(b): return hashlib.sha256(b).hexdigest()
+          v = json.loads(Path('version.json').read_text())
+          pending = Path('pending-release.json')
+          if pending.exists():
+              p = json.loads(pending.read_text())
+              base = Path('Local-AI-Update.apk').read_bytes()
+              assert sha(base) == p['baseSha256']
+              paths=[Path(x) for x in p['patchParts']]
+              assert all(x.parent == Path('pending-patch') for x in paths)
+              patch=json.loads(gzip.decompress(b''.join(x.read_bytes() for x in paths)))
+              data=b''.join(base[op[1]:op[1]+op[2]] if op[0]=='c' else base64.b64decode(op[1]) for op in patch)
+              assert len(data)==p['bytes'] and sha(data)==p['sha256']
+              assert p['versionCode']>v['versionCode']
+              assert p['versionName'].replace('.','').isdigit()
+              parts=[]
+              for i,start in enumerate(range(0,len(data),750000)):
+                  dest=Path('apk-v'+p['versionName'])/f'part{i:03d}'
+                  dest.parent.mkdir(exist_ok=True)
+                  dest.write_bytes(data[start:start+750000])
+                  parts.append(str(dest))
+              v=dict(versionCode=p['versionCode'],versionName=p['versionName'],bytes=len(data),sha256=sha(data),parts=parts,learning=p.get('learning',v.get('learning',{})))
+              Path('version.json').write_text(json.dumps(v,ensure_ascii=False,indent=2)+'\n')
+              pending.unlink()
+              for path in paths: path.unlink()
+          else:
+              data=b''.join(Path(x).read_bytes() for x in v['parts'])
+              assert len(data)==v['bytes'] and sha(data)==v['sha256']
+          Path('Local-AI-Update.apk').write_bytes(data)
           PY
-      - name: Publish verified APK
-        run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add Local-AI-Update.apk
-          git diff --cached --quiet || (git commit -m "Publish verified signed APK" && git push origin HEAD:local-ai-update-info)
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish verified signed APK"
+            git push origin HEAD:local-ai-update-info
+          fi
