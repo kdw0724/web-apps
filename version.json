@@ -1,42 +1,42 @@
 {
-  "versionCode": 11,
-  "versionName": "0.2.9",
-  "bytes": 16087302,
-  "sha256": "a0f206b9d9ce63c728637ad3d4ab78815e1fc1fb67859afdf5c9099c2494c03d",
+  "versionCode": 12,
+  "versionName": "0.3.0",
+  "bytes": 16091398,
+  "sha256": "af3db869ebc9fb0af7bad96e2d375441ad0a9e1d3172d20307dad7fbda2593d9",
   "parts": [
-    "apk-v0.2.9/part000",
-    "apk-v0.2.9/part001",
-    "apk-v0.2.9/part002",
-    "apk-v0.2.9/part003",
-    "apk-v0.2.9/part004",
-    "apk-v0.2.9/part005",
-    "apk-v0.2.9/part006",
-    "apk-v0.2.9/part007",
-    "apk-v0.2.9/part008",
-    "apk-v0.2.9/part009",
-    "apk-v0.2.9/part010",
-    "apk-v0.2.9/part011",
-    "apk-v0.2.9/part012",
-    "apk-v0.2.9/part013",
-    "apk-v0.2.9/part014",
-    "apk-v0.2.9/part015",
-    "apk-v0.2.9/part016",
-    "apk-v0.2.9/part017",
-    "apk-v0.2.9/part018",
-    "apk-v0.2.9/part019",
-    "apk-v0.2.9/part020",
-    "apk-v0.2.9/part021"
+    "apk-v0.3.0/part000",
+    "apk-v0.3.0/part001",
+    "apk-v0.3.0/part002",
+    "apk-v0.3.0/part003",
+    "apk-v0.3.0/part004",
+    "apk-v0.3.0/part005",
+    "apk-v0.3.0/part006",
+    "apk-v0.3.0/part007",
+    "apk-v0.3.0/part008",
+    "apk-v0.3.0/part009",
+    "apk-v0.3.0/part010",
+    "apk-v0.3.0/part011",
+    "apk-v0.3.0/part012",
+    "apk-v0.3.0/part013",
+    "apk-v0.3.0/part014",
+    "apk-v0.3.0/part015",
+    "apk-v0.3.0/part016",
+    "apk-v0.3.0/part017",
+    "apk-v0.3.0/part018",
+    "apk-v0.3.0/part019",
+    "apk-v0.3.0/part020",
+    "apk-v0.3.0/part021"
   ],
   "learning": {
-    "version": 5,
+    "version": 6,
     "reply": [
-      "Provide exactly one very easy, complete and context-appropriate STAFF reply to the actual latest customer utterance, not a memorized example. Use common words and short grammar, but keep the essential meaning. A short safety warning may include the hazard and clear request. SAY: foreign-language sentence only. HELP: Korean meaning, pinyin and Hangul sound with tones, key words. If the user's Hangul is Mandarin pronunciation, interpret only that actual utterance. No unrelated prices, payments, greetings or examples.",
-      "1순위: 0보다 자연스러운 쉬운 한 문장, 문맥에 맞게. SAY 문장만, HELP 뜻·병음·한글발음·성조·핵심 단어.",
-      "2순위: 짧고 완전한 문장. 답하는 대상과 실제 의미가 명확해야 한다. 뜻 발음 어순.",
-      "3순위: 일상에서 현지인이 실제 쓰는 자연스러운 응대. 이유와 뉘앙스.",
-      "4순위: 정중한 고객 응대. 필요한 이유도 짧게 설명. 뜻 발음 문장구조.",
-      "5순위: 문법적으로 정확하고 자연스러운 정석 문장. 직역, 자연스러운 뜻, 발음, 문장 구조.",
-      "6순위: 상황을 충분히 설명하는 표현, 정중한 대안, 오해 시 다시 설명하는 방법. 뜻 발음 구조."
+      "실제 손님에게 할 가장 쉬운 완전한 답변 한 문장. 첫 줄은 외국어, 다음은 한국어 뜻과 발음.",
+      "아주 쉬운 단어를 사용한 자연스러운 답변 한 문장. 뜻과 발음.",
+      "쉬운 완전한 문장. 뜻과 발음, 핵심 단어.",
+      "일상에서 자연스럽게 쓰는 문장. 뜻, 발음, 어순.",
+      "정중한 손님 응대 표현. 뜻, 발음, 정중한 뉘앙스.",
+      "정석적이고 정확한 문장. 뜻, 발음, 문장 구조.",
+      "실제 상황에 맞는 보다 자세한 정중한 응대. 뜻, 발음, 구조와 뉘앙스."
     ],
     "roleplays": [
       {
@@ -50,6 +50,13 @@
       }
     ],
     "dialogue": "The actual learner input is the staff's speech. Understand Mandarin phonetic Hangul in context. Respond naturally as the other person, in the selected language. Ask a brief relevant question if unclear. Do not repeat instructions, do not translate or explain unless the user requests coaching through the tutor.",
-    "tutor": "Explain only the learner's actual utterance or the actual customer's message in Korean. Generate a relevant new staff response from the current dialogue; do not repeat instruction text. No prewritten examples. For Mandarin provide pronunciation and tones."
+    "tutor": "현재 실제 대화에 맞춰 짧게 한국어로 설명한다. 실제 손님 말은 그대로 이해하고 새로운 직원 답변을 생성한다. 예시문이나 설정문을 복사하지 않는다. 중국어 답변은 병음, 한글 근사 발음, 성조를 함께 설명한다.",
+    "listen": [
+      "손님이 지금 원하는 것만 한국어로 짧게. 전체 번역은 아직 하지 않는다.",
+      "핵심 단어 2~3개와 한국어 뜻.",
+      "문장을 짧은 의미 단위로 끊고 각각 한국어 뜻, 중국어면 병음과 한글 발음.",
+      "전체 문장의 자연스러운 한국어 뜻과 직역.",
+      "손님이 원하는 처리와 직원이 어떤 방향으로 답해야 하는지 한국어로 알려준다."
+    ]
   }
 }
