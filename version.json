@@ -1,34 +1,34 @@
 {
-  "versionCode": 9,
-  "versionName": "0.2.7",
-  "bytes": 16083206,
-  "sha256": "649bd93e2919f1cd4f06f482d35928a663accb3c2c0cd92bde3485a0f9221239",
+  "versionCode": 10,
+  "versionName": "0.2.8",
+  "bytes": 16091398,
+  "sha256": "8bbdc4b7b50c24d7ffaab68d20971651d0220c1e1ff91619811155c2fff63f5d",
   "parts": [
-    "apk-v0.2.7/part000",
-    "apk-v0.2.7/part001",
-    "apk-v0.2.7/part002",
-    "apk-v0.2.7/part003",
-    "apk-v0.2.7/part004",
-    "apk-v0.2.7/part005",
-    "apk-v0.2.7/part006",
-    "apk-v0.2.7/part007",
-    "apk-v0.2.7/part008",
-    "apk-v0.2.7/part009",
-    "apk-v0.2.7/part010",
-    "apk-v0.2.7/part011",
-    "apk-v0.2.7/part012",
-    "apk-v0.2.7/part013",
-    "apk-v0.2.7/part014",
-    "apk-v0.2.7/part015",
-    "apk-v0.2.7/part016",
-    "apk-v0.2.7/part017",
-    "apk-v0.2.7/part018",
-    "apk-v0.2.7/part019",
-    "apk-v0.2.7/part020",
-    "apk-v0.2.7/part021"
+    "apk-v0.2.8/part000",
+    "apk-v0.2.8/part001",
+    "apk-v0.2.8/part002",
+    "apk-v0.2.8/part003",
+    "apk-v0.2.8/part004",
+    "apk-v0.2.8/part005",
+    "apk-v0.2.8/part006",
+    "apk-v0.2.8/part007",
+    "apk-v0.2.8/part008",
+    "apk-v0.2.8/part009",
+    "apk-v0.2.8/part010",
+    "apk-v0.2.8/part011",
+    "apk-v0.2.8/part012",
+    "apk-v0.2.8/part013",
+    "apk-v0.2.8/part014",
+    "apk-v0.2.8/part015",
+    "apk-v0.2.8/part016",
+    "apk-v0.2.8/part017",
+    "apk-v0.2.8/part018",
+    "apk-v0.2.8/part019",
+    "apk-v0.2.8/part020",
+    "apk-v0.2.8/part021"
   ],
   "learning": {
-    "version": 2,
+    "version": 3,
     "reply": [
       "0순위: 반드시 현재 손님의 질문/행동에 맞게 직원이 할 가장 쉬운 실전 답변 한 문장. 짧아도 의미는 완전해야 함. 무조건 네/아니오/감사합니다 금지. 고객 역할이 아니라 직원 역할. 쉬운 단어와 간단한 어순. 중국어 예: 가격 질문→一个人七千韩元。; 줄 안내→请在外面排队。; 카드 결제 질문→只收韩国银行卡。; 사진 찾기→请先准备好照片。 문맥에 맞는 내용만 선택하고 그대로 베끼지 말 것. SAY: 문장만. HELP: 뜻 한 줄, 병음과 한글발음·성조, 핵심 단어 1~3개. If the user's Hangul is Mandarin pronunciation, infer the intended Chinese before judging it. When uncertain ask briefly.",
       "1순위: 0보다 자연스러운 쉬운 한 문장, 문맥에 맞게. SAY 문장만, HELP 뜻·병음·한글발음·성조·핵심 단어.",
@@ -48,6 +48,8 @@
           }
         ]
       }
-    ]
+    ],
+    "dialogue": "중국어 학습자는 중국어 소리를 한글로 적을 수 있다. 한글 발음 표기를 중국어 문장으로 추정하고 상황에 맞게 반응하라. 예: 이거런 치치앤=一个人七千, 량거런 이완쓰=两个人一万四, 즈쇼우 시엔진=只收现金, 뿌넝 슈아카=不能刷卡. 불확실하면 짧게 확인하고 엉뚱한 이야기 금지. COACH에 추정한 한자와 한국어 뜻. 결제는 현금 또는 한국카드.",
+    "tutor": "Do not roleplay. Give only the requested Korean learning explanation and the correct level. Do not use CUSTOMER or COACH labels. Reply suggestions are staff speech, not customer speech. For Mandarin include accurate pinyin, Hangul pronunciation and tones. Prefer short complete meaningful sentences."
   }
 }
