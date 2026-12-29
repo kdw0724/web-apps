@@ -1,0 +1,10 @@
+{
+  "versionCode": 19,
+  "versionName": "0.4.1",
+  "baseSha256": "1df77d80771c38bc869be2218e76aded0f39405ed2bcd5a8aeb622ca15115aa4",
+  "sha256": "48e263fe46e16ca997ed1d1025a8c531271f177faec1ed4d260d5506fc436499",
+  "bytes": 16218374,
+  "patchParts": [
+    "pending-patch/part000"
+  ]
+}
